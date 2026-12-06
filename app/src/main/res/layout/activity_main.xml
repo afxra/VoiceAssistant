@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121214">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎙️ دستیار صوتی"
+        android:textColor="#F0F0F3"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="48dp" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="آماده‌ام. دکمه را نگه دار و فرمان بده."
+        android:textColor="#A0A0B0"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:padding="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginHorizontal="24dp" />
+
+    <TextView
+        android:id="@+id/tvCommand"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#1E1E24"
+        android:padding="16dp"
+        android:text=""
+        android:textColor="#E0E0F0"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:minHeight="60dp"
+        app:layout_constraintTop_toBottomOf="@id/tvStatus"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginHorizontal="24dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnListen"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:text="🎙️"
+        android:textSize="40sp"
+        app:cornerRadius="70dp"
+        android:backgroundTint="#3A6EFF"
+        app:layout_constraintTop_toBottomOf="@id/tvCommand"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp" />
+
+    <TextView
+        android:id="@+id/tvHint"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="نمونه فرمان‌ها:\n• call mom\n• play music\n• play Bohemian Rhapsody\n• stop music\n• open gallery\n• close gallery"
+        android:textColor="#606075"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        app:layout_constraintTop_toBottomOf="@id/btnListen"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"
+        android:layout_marginHorizontal="24dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
