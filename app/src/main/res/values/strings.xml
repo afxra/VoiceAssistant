@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoiceAssistant</string>
+    <string name="hold_to_speak">Tap to Speak</string>
+    <string name="listening">Listening...</string>
+    <string name="processing">Processing...</string>
+</resources>
